@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|c:\\users\\hp\\source\\repos\\binarysearchtree\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|c:\\users\\hp\\source\\repos\\binarysearchtree\\bigonotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|solutionrelative:bigonotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|c:\\users\\hp\\source\\repos\\binarysearchtree\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|c:\\users\\hp\\source\\repos\\binarysearchtree\\sortingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|solutionrelative:sortingalgorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|c:\\users\\hp\\source\\repos\\binarysearchtree\\treenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FEB6046-BD06-4B22-8CEF-45CBA5A38F0E}|BinarySearchTree.csproj|solutionrelative:treenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:406405925:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SortingAlgorithms.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\SortingAlgorithms.cs",
+              "RelativeDocumentMoniker": "SortingAlgorithms.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\SortingAlgorithms.cs",
+              "RelativeToolTip": "SortingAlgorithms.cs",
+              "ViewState": "AQIAAKsAAAAAAAAAAAAIwIsAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:12:12.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BigONotations.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\BigONotations.cs",
+              "RelativeDocumentMoniker": "BigONotations.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\BigONotations.cs",
+              "RelativeToolTip": "BigONotations.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T16:59:46.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AQIAAJ0AAAAAAAAAAAAqwKoAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:19:01.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TreeNode.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\TreeNode.cs",
+              "RelativeDocumentMoniker": "TreeNode.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\TreeNode.cs",
+              "RelativeToolTip": "TreeNode.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:09:28.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\BinarySearchTree\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:05:41.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
